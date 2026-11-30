@@ -5,11 +5,19 @@
 # https://translate.discourse.org/
 
 sv:
+  admin_js:
+    admin:
+      site_settings:
+        categories:
+          discourse_whos_online: "Discourse – Användare på nätet"
   js:
     whos_online:
       title:
         one: "Online (%{count}):"
         other: "Online (%{count}):"
+      tooltip:
+        one: "Användare som varit aktiva under den senaste minuten"
+        other: "Användare som varit aktiva under de senaste %{count} minuterna"
       no_users: "Inga användare online just nu"
       count_only:
         one: "%{count} användare online"
